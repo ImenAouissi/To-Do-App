@@ -1,4 +1,4 @@
-# Élan, une application To-Do
+# Application To-Do
 
 Ajoutez, cochez, filtrez et supprimez vos tâches, avec une barre de progression.
 
